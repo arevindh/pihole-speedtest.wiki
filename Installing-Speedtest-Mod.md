@@ -8,7 +8,7 @@ Configure correct timezone for graph *Need for graph to work correctly
 
 	sudo dpkg-reconfigure tzdata  
 
-select your timezone
+Select your timezone
 
 Find php version 
 	php -v
