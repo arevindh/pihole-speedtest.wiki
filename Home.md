@@ -10,3 +10,7 @@ What does this mod have in extra ?
 2. Custom speed test server selection.
 3. Detailed speedtest results page.
 4. Ability to schedule speedtest interval.
+
+[Install Instructions](https://github.com/arevindh/pihole-speedtest/wiki/Installing-Speedtest-Mod)
+
+[Update Instructions](https://github.com/arevindh/pihole-speedtest/wiki/Updating-Mod-Speedtest)
