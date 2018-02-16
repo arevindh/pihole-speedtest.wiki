@@ -1,4 +1,4 @@
-##Start with installing required packages on your Raspberry Pi / Linux# 
+## Start with installing required packages on your Raspberry Pi / Linux
 
 	sudo apt install python-pip
 	sudo pip install speedtest-cli
@@ -24,27 +24,27 @@ Restart Pi###
 
 	sudo reboot
 
-You can try run it using### 
+You can try run it using
 
 	speedtest-cli -h
 
-Test Pihole speedtest from commandline### 
+### Test Pihole speedtest from commandline 
 
 	sudo pihole -a -sn
 
-If Everything is ok, proceed to next step### 
+If Everything is ok, proceed to next step
 
-Backup original admin folder### 
+### Backup original admin folder
 
 	sudo su
 	cd /var/www/html
 	mv admin org_admin
 	git clone https://github.com/arevindh/AdminLTE admin
 
-Get latest webscripts file### 
+### Get latest webscripts file
 
 	cd /opt/pihole/
 	mv webpage.sh webpage.sh.org
 	wget https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/webpage.sh
 
-Done### 
+## Done
