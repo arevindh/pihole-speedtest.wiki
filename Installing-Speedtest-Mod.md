@@ -1,12 +1,10 @@
 Start with installing required packages on your Raspberry Pi / Linux
-
-
-    sudo apt install python-pip
+	sudo apt install python-pip
 	sudo pip install speedtest-cli
 	sudo apt install sqlite3
-	#Configure correct timezone for graph *Need for graph to work correctly
+Configure correct timezone for graph *Need for graph to work correctly
 	sudo dpkg-reconfigure tzdata  
-	#select your timezone
+select your timezone
 
 Find php version 
 	php -v
