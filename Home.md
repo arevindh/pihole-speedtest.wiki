@@ -14,3 +14,5 @@ What does this mod have in extra ?
 [Install Instructions](https://github.com/arevindh/pihole-speedtest/wiki/Installing-Speedtest-Mod)
 
 [Update Instructions](https://github.com/arevindh/pihole-speedtest/wiki/Updating-Mod-Speedtest)
+
+[Uninstall Instructions](https://github.com/arevindh/pihole-speedtest/wiki/Updating-Mod-Speedtest)
