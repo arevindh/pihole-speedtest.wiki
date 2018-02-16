@@ -1,4 +1,4 @@
-So this project is  just another fun project integrating speedtest to PiHole Web UI.
+So [project](https://blog.arevindh.com/2017/07/13/add-speedtest-to-pihole-webui/) is just another fun project integrating speedtest to PiHole Web UI.
 
 Note : It’s just a quick solution , nowhere near perfect . If you made it better please let me know [here](https://github.com/arevindh/pihole-speedtest/issues)
 
