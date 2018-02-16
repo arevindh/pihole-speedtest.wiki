@@ -17,7 +17,7 @@
     ### If there is any problems with pulls try
 
     cd /var/www/html/
-    mv admin 3.1_admin
+    mv admin old_admin
     git clone https://github.com/arevindh/AdminLTE admin
 
 **Update pihole using default command**
