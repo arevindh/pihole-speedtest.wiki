@@ -1,10 +1,4 @@
-##New 
-v3.3    <-- 15 Feb 2018 ( use the same procedure )
------
-v3.2.1 <-- 24 Dec 2017
----
-If you using Pi-hole speedtest mod you may encounter update problems, here is how to update speedtest mod.
-
+# Here is how to update speedtestMod for pihole
     sudo su
 **Get latest admin repo**
 
@@ -17,9 +11,9 @@ If you using Pi-hole speedtest mod you may encounter update problems, here is ho
     git pull mod master
 	
     ### If there is any problems with pulls try
-            cd /var/www/html/
-            mv admin 3.1_admin
-            git clone https://github.com/arevindh/AdminLTE admin
+    cd /var/www/html/
+    mv admin 3.1_admin
+    git clone https://github.com/arevindh/AdminLTE admin
 
 **Update pihole using default command**
    
