@@ -2,15 +2,15 @@
 
 Get original admin codebase from git
 
-	sudo us
+	sudo su
 	cd /var/www/html
 	mv admin mod_admin
 	git clone https://github.com/pi-hole/AdminLTE admin
-	cd /opt/pihole/
-	mv webpage.sh webpage.sh.mod
 
 Get original webpage.sh file from git
 
+	cd /opt/pihole/
+	mv webpage.sh webpage.sh.mod
 	wget https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/webpage.sh
 	chmod +x webpage.sh
 
