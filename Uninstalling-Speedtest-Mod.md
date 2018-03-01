@@ -14,6 +14,6 @@ Get original webpage.sh file from git
 	wget https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/webpage.sh
 	chmod +x webpage.sh
 
-In case you need update pihole using 
+In case you need update pihole, use
 
 	pihole -up
