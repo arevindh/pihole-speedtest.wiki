@@ -28,10 +28,6 @@ You can try run it using
 
 	speedtest-cli -h
 
-### Test Pihole speedtest from commandline 
-
-	sudo pihole -a -sn
-
 If Everything is ok, proceed to next step
 
 ### Backup original admin folder
@@ -46,5 +42,11 @@ If Everything is ok, proceed to next step
 	cd /opt/pihole/
 	mv webpage.sh webpage.sh.org
 	wget https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/webpage.sh
+
+
+
+### Test Pihole speedtest from commandline 
+
+	sudo pihole -a -sn
 
 ## Done
