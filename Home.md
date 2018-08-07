@@ -1,3 +1,13 @@
+## Updates
+
+Updated Aug 7th 2018
+
+* Pi-hole v4.0 released on 2018-08-06. Speedtest mod integration is going on will take approx 3 - 5 days
+
+
+
+## About the project
+
 So [project](https://blog.arevindh.com/2017/07/13/add-speedtest-to-pihole-webui/) is just another fun project integrating speedtest to PiHole Web UI.
 
 Note : It’s just a quick solution , nowhere near perfect . If you made it better please let me know [here](https://github.com/arevindh/AdminLTE/issues)
