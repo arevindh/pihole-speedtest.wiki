@@ -2,7 +2,7 @@
 
 **Aug 7th 2018**
 
-* Pi-hole v4.0 released on 2018-08-06. Speedtest mod integration is going on will take approx 3 - 5 days.
+* Pi-hole v4.0 released on 2018-08-06. Speedtest mod integration is going on will take approx 3 to 5 days.
 
 
 
