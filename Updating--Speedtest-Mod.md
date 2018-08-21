@@ -2,6 +2,20 @@
     sudo su
 **Get latest admin repo**
 
+    cd /var/www/html/admin
+
+    git remote -v 
+	
+    #if git remote -v  gives something  "origin  https://github.com/arevindh/AdminLTE"   
+
+    git pull
+
+    # if git remote -v  gives something  "mod  https://github.com/arevindh/AdminLTE"   
+
+    git pull mod master
+	
+    ### If there is any problems with pulls try
+
     cd /var/www/html/
     mv admin old_admin
     git clone https://github.com/arevindh/AdminLTE admin
