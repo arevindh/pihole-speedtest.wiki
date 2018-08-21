@@ -17,7 +17,7 @@
 ## Get latest speedtest admin repo (delete )
     cd /var/www/html/
     mv admin org_admin
-    git clone https://github.com/arevindh/AdminLTE admins
+    git clone https://github.com/arevindh/AdminLTE admin
     
 ## Get latest webpage.sh file
     cd /opt/pihole/
