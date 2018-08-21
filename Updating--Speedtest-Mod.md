@@ -1,38 +1,31 @@
 # Here is how to update speedtestMod for pihole
+## Revert to pi-hole official pihole
+### Revert admin 
     sudo su
-**Get latest admin repo**
-
-    cd /var/www/html/admin
-
-    git remote -v 
-	
-    #if git remote -v  gives something  "origin  https://github.com/arevindh/AdminLTE"   
-
-    git pull
-
-    # if git remote -v  gives something  "mod  https://github.com/arevindh/AdminLTE"   
-
-    git pull mod master
-	
-    ### If there is any problems with pulls try
-
     cd /var/www/html/
-    mv admin old_admin
-    git clone https://github.com/arevindh/AdminLTE admin
-
-**Update pihole using default command**
-   
-    pihole -up  
-    
-**Get latest webpage.sh file**
-
+    rm -rf admin
+    git clone https://github.com/pi-hole/AdminLTE admin
+### Revert pi-hole 
     cd /opt/pihole/
-    mv webpage.sh webpage.sh.mod
+    rm webpage.sh
+    wget https://github.com/pi-hole/pi-hole/raw/master/advanced/Scripts/webpage.sh
+    chmod +x webpage.sh
+## Update Pihole
+
+    pihole -up  
+
+## Get latest speedtest admin repo (delete )
+    cd /var/www/html/
+    mv admin org_admin
+    git clone https://github.com/arevindh/AdminLTE admins
+    
+## Get latest webpage.sh file
+    cd /opt/pihole/
+    mv webpage.sh webpage.sh.org
     wget https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/webpage.sh
     chmod +x webpage.sh
 
-Update version info
-
+## Update version info
     pihole updatechecker local
 
-If you encounter any problems please let me know.
+If you encounter any problems please [let me know](https://plus.google.com/u/1/communities/108951097876035380103).
