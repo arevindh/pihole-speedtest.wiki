@@ -18,7 +18,7 @@ if it is 5.x
 
 if it is 7.x
 
-	sudo apt install php7.0-sqlite
+	sudo apt install php7.x-sqlite  // change `x` to your version
 
 Restart Pi### 
 
