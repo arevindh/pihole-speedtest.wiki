@@ -11,7 +11,9 @@ Configure correct timezone for graph *Need for graph to work correctly
 Select your timezone
 
 Find php version 
+
 	php -v
+
 if it is 5.x
 
 	sudo apt install php5-sqlite
