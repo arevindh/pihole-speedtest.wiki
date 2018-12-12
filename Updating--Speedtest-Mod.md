@@ -14,14 +14,14 @@
 
     pihole -up  
 
-## Get latest speedtest admin repo (delete )
+## Get latest speedtest admin repo
     cd /var/www/html/
-    mv admin org_admin
+    mv admin org_admin # remove old org_admin folder if exists
     git clone https://github.com/arevindh/AdminLTE admin
     
 ## Get latest webpage.sh file
     cd /opt/pihole/
-    mv webpage.sh webpage.sh.org
+    mv webpage.sh webpage.sh.org # remove old webpage.sh.org file if exists
     wget https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/webpage.sh
     chmod +x webpage.sh
 
