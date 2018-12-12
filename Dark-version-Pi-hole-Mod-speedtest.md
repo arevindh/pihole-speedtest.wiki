@@ -6,7 +6,7 @@ Source [https://github.com/lkd70/PiHole-Dark](https://github.com/lkd70/PiHole-Da
 
 ```
 sudo su
-cd /var/www/admin
+cd /var/www
 mv admin admin_modded
 git clone https://github.com/HDLabs/AdminLTE-Speedtest-Dark admin
 ```
