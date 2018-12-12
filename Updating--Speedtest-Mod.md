@@ -14,7 +14,7 @@
 
     pihole -up  
 
-## Get latest speedtest admin repo
+## Get latest speedtest admin repo  
     cd /var/www/html/
     mv admin org_admin # remove old org_admin folder if exists
     git clone https://github.com/arevindh/AdminLTE admin
@@ -27,5 +27,7 @@
 
 ## Update version info
     pihole updatechecker local
+
+Dark Version avaiable [Here](https://github.com/arevindh/pihole-speedtest/wiki/Dark-version-Pi-hole-Mod-speedtest)
 
 If you encounter any problems please [let me know](https://plus.google.com/u/1/communities/108951097876035380103).
