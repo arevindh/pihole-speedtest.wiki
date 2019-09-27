@@ -1,4 +1,11 @@
 # Here is how to update speedtestMod for pihole
+
+# Automated Updates
+
+curl -sSL https://github.com/arevindh/pihole-speedtest/raw/master/update.sh | bash
+
+# Manual instructions
+
 ## Revert to pi-hole official pihole
 ### Revert admin 
     sudo su
