@@ -2,7 +2,7 @@
 
 # Automated Updates
 
-curl -sSL https://github.com/arevindh/pihole-speedtest/raw/master/update.sh | bash
+`curl -sSL https://github.com/arevindh/pihole-speedtest/raw/master/update.sh | bash`
 
 # Manual instructions
 
