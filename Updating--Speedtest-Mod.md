@@ -1,6 +1,6 @@
 # Here is how to update speedtestMod for pihole
 
-# Automated Updates
+# One-click Update
 
 `curl -sSL https://github.com/arevindh/pihole-speedtest/raw/master/update.sh | bash`
 
