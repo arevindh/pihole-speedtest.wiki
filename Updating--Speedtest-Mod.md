@@ -6,6 +6,10 @@
 
 # Manual instructions
 
+## Install Speedtest CLI
+
+(Install Speedtest CLI)[https://www.speedtest.net/apps/cli]
+
 `sudo apt update`
 
 `sudo apt install jq -y`
