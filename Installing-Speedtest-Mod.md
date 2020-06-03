@@ -3,6 +3,7 @@
 	sudo apt install python-pip
 	sudo pip install speedtest-cli
 	sudo apt install sqlite3
+	sudo apt install jq -y
 
 Configure correct timezone for graph *Need for graph to work correctly
 
