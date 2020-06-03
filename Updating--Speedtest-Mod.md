@@ -6,9 +6,9 @@
 
 # Manual instructions
 
-## Install Speedtest CLI
+## Install Speedtest CLI (Important)
 
-(Install Speedtest CLI)[https://www.speedtest.net/apps/cli]
+[Install Speedtest CLI](https://www.speedtest.net/apps/cli)
 
 `sudo apt update`
 
