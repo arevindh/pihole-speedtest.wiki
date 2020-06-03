@@ -6,6 +6,10 @@
 
 # Manual instructions
 
+`sudo apt update`
+
+`sudo apt install jq -y`
+
 ## Revert to pi-hole official pihole
 ### Revert admin 
     sudo su
