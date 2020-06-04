@@ -1,3 +1,8 @@
+
+# Install Speedtest CLI 
+
+[Install Speedtest CLI](https://www.speedtest.net/apps/cli)
+
 ## Start with installing required packages on your Raspberry Pi / Linux
 
 	sudo apt install python-pip
