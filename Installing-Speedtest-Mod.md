@@ -5,8 +5,8 @@
 
 ## Start with installing required packages on your Raspberry Pi / Linux
 
-	sudo apt install python-pip
-	sudo pip install speedtest-cli
+	sudo apt install python-pip # not required for official CLI
+	sudo pip install speedtest-cli # not required for official CLI
 	sudo apt install sqlite3
 	sudo apt install jq -y
 
