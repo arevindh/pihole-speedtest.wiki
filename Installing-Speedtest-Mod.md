@@ -51,10 +51,15 @@ If Everything is ok, proceed to next step
 	mv webpage.sh webpage.sh.org
 	wget https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/webpage.sh
 
+### Go to the settings page
 
-
+	![](https://i.imgur.com/w603t31.png)
+	Set speedtest schedule and Display range
+	Tick Flush speedtest history (for the first time only)
+	Set speedtest mode to Official CLI
+	
 ### Test Pihole speedtest from commandline 
 
-	sudo pihole -a -sn
+	sudo "/var/www/html/admin/scripts/pi-hole/speedtest/speedtest-official.sh" 
 
 ## Done
