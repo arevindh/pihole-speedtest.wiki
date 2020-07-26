@@ -53,7 +53,7 @@ If Everything is ok, proceed to next step
 
 ### Go to the settings page
 
-	![](https://i.imgur.com/w603t31.png)
+![](https://i.imgur.com/w603t31.png)
 	Set speedtest schedule and Display range
 	Tick Flush speedtest history (for the first time only)
 	Set speedtest mode to Official CLI
