@@ -1,14 +1,17 @@
 
-# Install Speedtest CLI 
+# Install Speedtest CLI  !!!!!!!!! Important !!!!!!!!!
 
 [Install Speedtest CLI](https://www.speedtest.net/apps/cli)
 
 ## Start with installing required packages on your Raspberry Pi / Linux
 
-	sudo apt install python-pip # not required for official CLI
-	sudo pip install speedtest-cli # not required for official CLI
-	sudo apt install sqlite3
-	sudo apt install jq -y
+~~sudo apt install python-pip # not required for official CLI~~
+
+~~sudo pip install speedtest-cli # not required for official CLI~~
+
+`sudo apt install sqlite3`
+
+`sudo apt install jq -y`
 
 Configure correct timezone for graph *Need for graph to work correctly
 
