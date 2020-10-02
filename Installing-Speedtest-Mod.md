@@ -60,6 +60,10 @@ If Everything is ok, proceed to next step
 	Set speedtest schedule and Display range
 	Tick Flush speedtest history (for the first time only)
 	Set speedtest mode to Official CLI
+
+### Select server choice (optional)
+
+Get your server id from here [https://c.speedtest.net/speedtest-servers-static.php](https://c.speedtest.net/speedtest-servers-static.php) (Thanks to @Afraidium for the suggestion )
 	
 ### Test Pihole speedtest from commandline 
 
