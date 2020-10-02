@@ -63,7 +63,7 @@ If Everything is ok, proceed to next step
 
 ### Select server choice (optional)
 
-Get your server id from here [https://c.speedtest.net/speedtest-servers-static.php](https://c.speedtest.net/speedtest-servers-static.php) (Thanks to @Afraidium for the suggestion )
+Get your server id from here [https://c.speedtest.net/speedtest-servers-static.php](https://c.speedtest.net/speedtest-servers-static.php) #56
 	
 ### Test Pihole speedtest from commandline 
 
