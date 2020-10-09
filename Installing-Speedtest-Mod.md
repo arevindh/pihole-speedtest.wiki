@@ -1,7 +1,28 @@
+## Remove Python CLI
 
-# Install Speedtest CLI  !!!!!!!!! Important !!!!!!!!!
+
+`sudo pip3 uninstall speedtest-cli` 
+
+OR
+
+`sudo pip uninstall speedtest-cli`
+
+OR
+
+`sudo apt-get remove speedtest-cli`
+
+***
+
+# Install Speedtest CLI  
+
+**The official test methord will only work after you have removed Python CLI  and installed Install Speedtest CLI**
+
+Please follow the following guide
 
 [Install Speedtest CLI](https://www.speedtest.net/apps/cli)
+
+***
+
 
 ## Start with installing required packages on your Raspberry Pi / Linux
 
