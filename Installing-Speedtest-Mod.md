@@ -58,7 +58,7 @@ Restart Pi###
 
 You can try run it using
 
-	speedtest-cli -h
+	speedtest
 
 If Everything is ok, proceed to next step
 
