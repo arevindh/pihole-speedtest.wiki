@@ -75,6 +75,12 @@ If Everything is ok, proceed to next step
 	mv webpage.sh webpage.sh.org
 	wget https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/webpage.sh
 
+### Copy Databasefile 
+
+```
+cp /var/www/html/admin/scripts/pi-hole/speedtest/speedtest.db /etc/pihole/
+```
+
 ### Go to the settings page
 
 ![](https://i.imgur.com/w603t31.png)
