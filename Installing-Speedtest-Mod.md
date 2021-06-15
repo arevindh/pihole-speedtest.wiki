@@ -15,11 +15,15 @@ OR
 
 # Install Speedtest CLI  
 
-**The official test methord will only work after you have removed Python CLI  and installed Install Speedtest CLI**
 
-Please follow the following guide
 
-[Install Speedtest CLI](https://www.speedtest.net/apps/cli)
+`wget https://install.speedtest.net/app/cli/ookla-speedtest-1.0.0-armhf-linux.tgz` (replace with your version)
+
+`tar -xvzf ookla-speedtest-1.0.0-armhf-linux.tgz`
+
+`mv speedtest /usr/bin/speedtest`
+
+`speedtest --version`
 
 ***
 
