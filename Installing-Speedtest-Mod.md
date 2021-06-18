@@ -15,7 +15,7 @@ OR
 
 # Install Speedtest CLI  
 
-
+`sudo su`
 
 `wget https://install.speedtest.net/app/cli/ookla-speedtest-1.0.0-armhf-linux.tgz` (replace with your version)
 
