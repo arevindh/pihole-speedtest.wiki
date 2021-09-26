@@ -1,8 +1,18 @@
 ### Here is how to update speedtestMod for pihole
 # Install Speedtest CLI  ++++ !!!!!!!!! Important !!!!!!!!!
 
-[Install Speedtest CLI](https://www.speedtest.net/apps/cli)
+sudo su
 
+```
+wget https://install.speedtest.net/app/cli/ookla-speedtest-1.0.0-armhf-linux.tgz (replace with your version)
+
+tar -xvzf ookla-speedtest-1.0.0-armhf-linux.tgz
+
+mv speedtest /usr/bin/speedtest
+
+speedtest --version
+
+```
 # One-click Update
 
 `curl -sSL https://github.com/arevindh/pihole-speedtest/raw/master/update.sh | bash`
