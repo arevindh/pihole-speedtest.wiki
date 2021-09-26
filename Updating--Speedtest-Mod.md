@@ -1,5 +1,5 @@
 ### Here is how to update speedtestMod for pihole
-# Install Speedtest CLI  ++++ !!!!!!!!! Important !!!!!!!!!
+# Install Speedtest CLI if you don't have it
 
 sudo su
 
