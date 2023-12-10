@@ -98,6 +98,6 @@ Get your server id from here [https://c.speedtest.net/speedtest-servers-static.p
 	
 ### Test Pihole speedtest from commandline 
 
-	sudo "/var/www/html/admin/scripts/pi-hole/speedtest/speedtest-official.sh" 
+	sudo "/var/www/html/admin/scripts/pi-hole/speedtest/speedtest.sh" 
 
 ## Done
