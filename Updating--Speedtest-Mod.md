@@ -1,54 +1,22 @@
-### Here is how to update speedtestMod for pihole
-# Install Speedtest CLI if you don't have it
+This is `(Re)install Latest` in the web interface.
 
-sudo su
+> **Docker Note**
+> You will need to rebuild the image without cache if there's a new official Pi-hole release that you want to get.
 
-```
-wget https://install.speedtest.net/app/cli/ookla-speedtest-1.0.0-armhf-linux.tgz (replace with your version)
+<details>
+<summary><strong>Via the Shell</strong></summary>
 
-tar -xvzf ookla-speedtest-1.0.0-armhf-linux.tgz
+The same as the above command, but also runs Pi-hole's update if not in Docker.
 
-mv speedtest /usr/bin/speedtest
+    curl -sSLN https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/speedtestmod/mod.sh | sudo bash -s up
 
-speedtest --version
+</details>
 
-```
-# One-click Update
+<details>
+<summary><strong>Docker Compose</strong></summary>
 
-`curl -sSL https://github.com/arevindh/pihole-speedtest/raw/master/update.sh | bash`
+You can use the button or the shell, or rebuild the image without cache, for example:
 
-# Manual instructions
+    docker compose down; docker compose build --no-cache; docker compose up -d
 
-
-`sudo apt update`
-
-`sudo apt install jq -y`
-
-## Revert to pi-hole official pihole
-### Revert admin 
-    sudo su
-    cd /var/www/html/
-    rm -rf admin
-    git clone https://github.com/pi-hole/AdminLTE admin
-### Revert pi-hole 
-    cd /opt/pihole/
-    rm webpage.sh
-    wget https://github.com/pi-hole/pi-hole/raw/master/advanced/Scripts/webpage.sh
-    chmod +x webpage.sh
-## Update Pihole
-
-    pihole -up  
-
-## Get latest speedtest admin repo  
-    cd /var/www/html/
-    mv admin org_admin # remove old org_admin folder if exists
-    git clone https://github.com/arevindh/AdminLTE admin
-    
-## Get latest webpage.sh file
-    cd /opt/pihole/
-    mv webpage.sh webpage.sh.org # remove old webpage.sh.org file if exists
-    wget https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/webpage.sh
-    chmod +x webpage.sh
-
-## Update version info
-    pihole updatechecker local
+</details>
