@@ -1,29 +1,32 @@
-## Updates
+# Pi-hole Speedtest
 
-**Aug 7th 2018**
+## The Speedtest Mod for Pi-hole
 
-* Speedtest mod is uptodate with Pi-hole v4.0
-* Pi-hole v4.0 released on 2018-08-06. Speedtest mod integration is going on will take approx 3 to 5 days.
+[![Join the chat at https://gitter.im/pihole-speedtest/community](https://badges.gitter.im/pihole-speedtest/community.svg)](https://gitter.im/pihole-speedtest/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge) [![Discord](https://badgen.net/badge/icon/discord?icon=discord&label)](https://discord.gg/TW9TfyM)
 
+![Dashboard](assets/dashboard.png)
 
+---
 
-## About the project
+Test your connection speed directly in the Pi-hole web interface! We try running speedtests using [Ookla's `speedtest`](https://www.speedtest.net/apps/cli), unless you already have [`speedtest-cli`](https://github.com/sivel/speedtest-cli) or [`librespeed`](https://github.com/librespeed/speedtest-cli) installed as `/usr/bin/speedtest`. Should one of these fail, the others will be tried.
 
-So [project](https://blog.arevindh.com/2017/07/13/add-speedtest-to-pihole-webui/) is just another fun project integrating speedtest to PiHole Web UI.
+Please keep in mind that:
 
-Note : It’s just a quick solution , nowhere near perfect . If you made it better please let me know [here](https://github.com/arevindh/AdminLTE/issues)
+* the more tests you run, the more data will be used, and
+* any issues about weird results should be directed to the maintainers of whichever speedtest package is installed on your system, not here.
 
-It will be using speedtest.net on background for testing. More frequent the speed tests more data will used.
+## Features
 
-What does this mod have in extra ?
+Pull requests and suggestions are welcome!
 
-1. Speedtest results of 1/2/4/7/30  days as graph.
-2. Custom speed test server selection.
-3. Detailed speedtest results page.
-4. Ability to schedule speedtest interval.
+* Fast and safe un/re/install and update script (Mod the Mod)
+* Supports Debian, Fedora, and derivatives with and without `systemd`
+* A pretty line or bar chart on the dashboard of any number of days
+* Test ad-hoc and/or on a schedule, with automatic failover
+* List the results and export them as a CSV in the log
+* View logs and servers in settings
+* Flush or restore the database
+* Customizable speedtest server
+* Everything is a button — no CLI required after install
 
-[Install Instructions](https://github.com/arevindh/pihole-speedtest/wiki/Installing-Speedtest-Mod)
-
-[Update Instructions](https://github.com/arevindh/pihole-speedtest/wiki/Updating--Speedtest-Mod)
-
-[Uninstall Instructions](https://github.com/arevindh/pihole-speedtest/wiki/Uninstalling-Speedtest-Mod)
+![Settings](assets/settings.png)
