@@ -1,103 +1,25 @@
-## Remove Python CLI
+Install (or reinstall) the latest version of the Mod and only the Mod. For information about Pi-hole in Docker, including an example, please refer to their [repo](https://github.com/pi-hole/docker-pi-hole/) and [docs](https://docs.pi-hole.net/).
 
+> **Docker Note**
+> Please wait a minute after installing until you start looking for issues.
 
-`sudo pip3 uninstall speedtest-cli` 
+<details>
+<summary><strong>Via the Shell</strong></summary>
 
-OR
+You can just pipe to bash! If you're using Docker, you'll need to run this command in the container (after every rebuild -- use Compose).
 
-`sudo pip uninstall speedtest-cli`
+    curl -sSLN https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/speedtestmod/mod.sh | sudo bash
 
-OR
+</details>
 
-`sudo apt-get remove speedtest-cli`
+<details>
+<summary><strong>Docker Compose</strong></summary>
 
-***
+Replace `image: pihole/pihole:latest` with the following in your `compose.yml`, then rebuild without cache.
 
-# Install Speedtest CLI  
+    build:
+        dockerfile_inline: |
+            FROM pihole/pihole:latest
+            RUN curl -sSLN https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/speedtestmod/mod.sh | sudo bash
 
-`sudo su`
-
-`wget https://install.speedtest.net/app/cli/ookla-speedtest-1.0.0-armhf-linux.tgz` (replace with your version)
-
-`tar -xvzf ookla-speedtest-1.0.0-armhf-linux.tgz`
-
-`mv speedtest /usr/bin/speedtest`
-
-`speedtest --version`
-
-***
-
-
-## Start with installing required packages on your Raspberry Pi / Linux
-
-~~sudo apt install python-pip # not required for official CLI~~
-
-~~sudo pip install speedtest-cli # not required for official CLI~~
-
-`sudo apt install sqlite3`
-
-`sudo apt install jq -y`
-
-Configure correct timezone for graph *Need for graph to work correctly
-
-	sudo dpkg-reconfigure tzdata  
-
-Select your timezone
-
-Find php version 
-
-	php -v
-
-if it is 5.x
-
-	sudo apt install php5-sqlite
-
-if it is 7.x
-
-	sudo apt install php7.x-sqlite  // change `x` to your version # if failed try php7.x-sqlite3
-
-Restart Pi### 
-
-	sudo reboot
-
-You can try run it using
-
-	speedtest
-
-If Everything is ok, proceed to next step
-
-### Backup original admin folder
-
-	sudo su
-	cd /var/www/html
-	mv admin org_admin
-	git clone https://github.com/arevindh/AdminLTE admin
-
-### Get latest webscripts file
-
-	cd /opt/pihole/
-	mv webpage.sh webpage.sh.org
-	wget https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/webpage.sh
-
-### Copy Databasefile 
-
-```
-cp /var/www/html/admin/scripts/pi-hole/speedtest/speedtest.db /etc/pihole/
-```
-
-### Go to the settings page
-
-![](https://i.imgur.com/w603t31.png)
-	Set speedtest schedule and Display range
-	Tick Flush speedtest history (for the first time only)
-	Set speedtest mode to Official CLI
-
-### Select server choice (optional)
-
-Get your server id from here [https://c.speedtest.net/speedtest-servers-static.php](https://c.speedtest.net/speedtest-servers-static.php) (Thanks to [Afraidium](https://github.com/arevindh/pihole-speedtest/issues/56))
-	
-### Test Pihole speedtest from commandline 
-
-	sudo "/var/www/html/admin/scripts/pi-hole/speedtest/speedtest.sh" 
-
-## Done
+</details>
