@@ -1,19 +1,24 @@
-## Uninstalling speedtest mod
+The Mod and only the Mod will be removed. The database will be preserved if it's not empty, but its backup will be deleted; be careful when uninstalling and clearing history.
 
-Get original admin codebase from git
+> **Docker Note**
+> We recommend using the button in settings.
 
-	sudo su
-	cd /var/www/html
-	mv admin mod_admin
-	git clone https://github.com/pi-hole/AdminLTE admin
+<details>
+<summary><strong>Via the Shell</strong></summary>
 
-Get original webpage.sh file from git
+You guessed it:
 
-	cd /opt/pihole/
-	mv webpage.sh webpage.sh.mod
-	wget https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/webpage.sh
-	chmod +x webpage.sh
+    curl -sSLN https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/speedtestmod/mod.sh | sudo bash -s un
 
-In case you need update pihole, use
+</details>
 
-	pihole -up
+<details>
+<summary><strong>Docker Compose</strong></summary>
+
+First use the button in settings, or the shell if you so choose, then revert the `build` back to an `image` so the Mod doesn't reinstall on the next rebuild. You can also comment out the `RUN` line:
+
+    build:
+        dockerfile_inline: FROM pihole/pihole:latest
+            # RUN curl -sSLN ...
+
+</details>
