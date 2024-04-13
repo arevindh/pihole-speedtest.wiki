@@ -7,7 +7,7 @@ You can use the `(Re)install Latest` button in the web interface's speedtest set
 
 The same as the install command, but also runs Pi-hole's update if not in Docker.
 
-    curl -sSLN https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/speedtestmod/mod.sh | sudo bash -s up
+    curl -sSLN https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/speedtestmod/mod.sh | sudo bash -s -- -u
 
 # Docker Compose
 
