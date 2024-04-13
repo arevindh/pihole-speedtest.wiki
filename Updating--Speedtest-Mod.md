@@ -1,4 +1,4 @@
-You can use the `(Re)install Latest` button in the web interface's speedtest settings, or one of the following methods, to update the Mod along with Pi-hole. To see available options, please look at the [wiki](https://github.com/arevindh/pihole-speedtest/wiki/The-Mod-Script).
+You can use the `(Re)install Latest` button in the web interface's speedtest settings, or one of the following methods, to update the Mod along with Pi-hole. To see other options, please look at the [wiki](https://github.com/arevindh/pihole-speedtest/wiki/The-Mod-Script).
 
 > **Docker Note**
 > You will need to rebuild the image without cache if there's a new official Pi-hole release that you want to get.
