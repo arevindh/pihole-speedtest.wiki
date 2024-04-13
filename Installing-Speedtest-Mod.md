@@ -1,19 +1,15 @@
-To install (or reinstall) the latest version of the Mod and only the Mod, please use our Mod Script, which automates the process of swapping Pi-hole's repos to our modded ones and ensures this is done efficiently. For information about running Pi-hole in Docker, including a Compose example, please refer to the official [repo](https://github.com/pi-hole/docker-pi-hole/) and [docs](https://docs.pi-hole.net/).
+Please use our Mod Script to install the latest version of the Mod, which automates the process of swapping Pi-hole's repos to our modded ones and ensures this is done efficiently. To see available options, please look at the [wiki](https://github.com/arevindh/pihole-speedtest/wiki/The-Mod-Script). For information about running Pi-hole in Docker, including a Compose example, please refer to the official [repo](https://github.com/pi-hole/docker-pi-hole/) and [docs](https://docs.pi-hole.net/).
 
 > **Docker Note**
-> Please wait a minute after installing until you start looking for issues.
+> You'll need to run the bash script from within the container after every rebuild if you're not using Compose.
 
-<details>
-<summary><strong>Via the Shell</strong></summary>
+# Via the Shell
 
-You can just pipe to bash! If you're using Docker, you'll need to run this command in the container (after every rebuild -- use Compose).
+You can just pipe to bash!
 
     curl -sSLN https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/speedtestmod/mod.sh | sudo bash
 
-</details>
-
-<details>
-<summary><strong>Docker Compose</strong></summary>
+# Docker Compose
 
 Replace `image: pihole/pihole:latest` with the following in your `compose.yml`, then rebuild without cache.
 
@@ -21,5 +17,3 @@ Replace `image: pihole/pihole:latest` with the following in your `compose.yml`, 
         dockerfile_inline: |
             FROM pihole/pihole:latest
             RUN curl -sSLN https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/speedtestmod/mod.sh | sudo bash
-
-</details>
