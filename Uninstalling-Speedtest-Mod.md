@@ -1,4 +1,4 @@
-The Mod and only the Mod will be removed. The database will be preserved if it's not empty, but its backup will be deleted; be careful when uninstalling and clearing history. To see other options, please look at the [wiki](https://github.com/arevindh/pihole-speedtest/wiki/The-Mod-Script).
+The Mod and only the Mod will be removed. The database will be preserved if it's not empty, but its backup will be deleted; be careful when uninstalling and clearing history.
 
 # Via the Shell
 
