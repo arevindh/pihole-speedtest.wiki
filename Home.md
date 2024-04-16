@@ -1,1 +1,1 @@
-Welcome to the pihole-speedtest wiki!
+[The Mod Script](https://github.com/arevindh/pihole-speedtest/wiki/The-Mod-Script) was written to manage the Mod. While its main functions are available in the web interface, it can take a few extra arguments  to help troubleshoot some problems. The default action is to sync local Pi-hole repos with our latest release.
