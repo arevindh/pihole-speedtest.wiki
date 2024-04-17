@@ -22,6 +22,6 @@ Run Pi-hole's update:
 
 # Docker Compose
 
-You can use the button or the shell! If there's a new FTL release, rebuild the image without cache:
+You can use the button or the shell! If there's a new FTL release, or you just want to, rebuild the image without cache:
 
     docker compose down; docker compose build --no-cache; docker compose up -d
