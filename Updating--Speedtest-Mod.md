@@ -2,13 +2,13 @@ You can use the `(Re)install Latest` button in the web interface's speedtest set
 
 # Via the Shell
 
-## No New FTL Release
+## No New Core or FTL Release
 
 Simply use what I like to call CD mode:
 
     curl -sSLN https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/speedtestmod/mod.sh | sudo bash -s -- -ci
 
-## New FTL Release
+## New Core or FTL Release
 
 ### Not Using Docker
 
@@ -22,6 +22,6 @@ Run Pi-hole's update:
 
 # Docker Compose
 
-You can use the button or the shell! If there's a new FTL release, or you just want to, rebuild the image without cache:
+You can use the button or the shell! If there's a new Core or FTL release, or you just want to, rebuild the image without cache:
 
     docker compose down; docker compose build --no-cache; docker compose up -d
