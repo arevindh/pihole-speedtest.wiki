@@ -10,7 +10,7 @@
 * `-d, --database, db`      flush/restore the database if it's not/empty (and exit if this is the only arg given)
 * `-v, --version`           display the version of the mod
 * `-x, --verbose`           show the commands being run
-* `-c, --careless`          skip check for missing dependencies
+* `-c, --continuous`        skip check for missing dependencies
 * `-h, --help`              display this help message
 
 *for when not updating Pi-hole nor switching repos
