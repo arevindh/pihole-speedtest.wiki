@@ -2,13 +2,13 @@ You can use the `(Re)install Latest` button in the web interface's speedtest set
 
 # Via the Shell
 
-## No New Core or FTL Release
+## No New Upstream Core or FTL Release
 
 Simply use what I like to call CD mode:
 
     curl -sSLN https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/speedtestmod/mod.sh | sudo bash -s -- -ci
 
-## New Core or FTL Release
+## New Upstream Core or FTL Release
 
 ### Not Using Docker
 
