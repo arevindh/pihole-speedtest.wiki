@@ -1,8 +1,5 @@
 Please use our Mod Script to install the latest version of the Mod. For information about running Pi-hole in Docker, including a Compose example, please refer to the official [repo](https://github.com/pi-hole/docker-pi-hole/) and [docs](https://docs.pi-hole.net/).
 
-> **Docker Note**
-> You'll need to run the bash script from within every new container if you're not using Compose.
-
 # Via the Shell
 
 You can just pipe to bash!
