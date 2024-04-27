@@ -22,10 +22,10 @@ You can use the button, the shell, or the following instructions.
 
 ## New Upstream Release
 
-### Using Compose or Dockerfile
+### Compose or Dockerfile
 
-Rebuild the image without cache.
+[Rebuild](https://github.com/arevindh/pihole-speedtest/wiki/Installing-Speedtest-Mod#with-docker) the image without cache.
 
-### Using Run
+### Run
 
-[Pull](https://github.com/pi-hole/docker-pi-hole/?tab=readme-ov-file#upgrading--reconfiguring) the updated image and [reinstall](https://github.com/arevindh/pihole-speedtest/wiki/Installing-Speedtest-Mod) the Mod if you’re not using the modded one. 
+[Pull](https://github.com/pi-hole/docker-pi-hole/?tab=readme-ov-file#upgrading--reconfiguring) the updated image and [reinstall](https://github.com/arevindh/pihole-speedtest/wiki/Installing-Speedtest-Mod#via-the-shell) the Mod if you’re not using the modded one. 
