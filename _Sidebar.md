@@ -1,4 +1,4 @@
-# Examples
+# Instructions
 
 ## [Updating](https://github.com/arevindh/pihole-speedtest/wiki/Updating--Speedtest-Mod)
 
