@@ -21,4 +21,4 @@ You can also run the Mod Script inside every new container yourself. For example
 
 and rebuilding without cache:
 
-    docker compose down; docker compose build --no-cache; docker compose up -d
+    docker compose pull; docker compose down; docker compose build --no-cache; docker compose up -d
