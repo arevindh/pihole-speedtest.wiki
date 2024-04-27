@@ -26,6 +26,6 @@ You can use the button, the shell, or the following instructions.
 
 [Pull](https://github.com/pi-hole/docker-pi-hole/?tab=readme-ov-file#upgrading--reconfiguring) the updated version and [reinstall](https://github.com/arevindh/pihole-speedtest/wiki/Installing-Speedtest-Mod) the Mod if you’re not using the modded image. 
 
-### Using Built Image
+### Using Dockerfile
 
-Just rebuild it without cache.
+Just rebuild the image without cache.
