@@ -2,13 +2,13 @@ You can use the `(Re)install Latest` button in the web interface's speedtest set
 
 # Via the Shell
 
-## No New Upstream Core or FTL Release
+## No New Upstream Release
 
 Simply use what I like to call CD mode:
 
     curl -sSLN https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/speedtestmod/mod.sh | sudo bash -s -- -ci
 
-## New Upstream Core or FTL Release
+## New Upstream Release
 
 Run Pi-hole's update:
 
@@ -16,10 +16,16 @@ Run Pi-hole's update:
 
 # With Docker
 
-## No New Upstream Core or FTL Release
+## No New Upstream Release
 
-You can use the button, the shell, or the following.
+You can use the button, the shell, or the following instructions.
 
-## New Upstream Core or FTL Release
+## New Upstream Release
 
-If you're using a (modded) image, pull the updated version like described [here](https://github.com/pi-hole/docker-pi-hole/?tab=readme-ov-file#upgrading--reconfiguring) and [reinstall](https://github.com/arevindh/pihole-speedtest/wiki/Installing-Speedtest-Mod). If you're building the image, rebuild it without cache.
+### Using Prebuilt Image
+
+[Pull](https://github.com/pi-hole/docker-pi-hole/?tab=readme-ov-file#upgrading--reconfiguring) the updated version and [reinstall](https://github.com/arevindh/pihole-speedtest/wiki/Installing-Speedtest-Mod) the Mod if you’re not using the modded image. 
+
+### Using Built Image
+
+Just rebuild it without cache.
