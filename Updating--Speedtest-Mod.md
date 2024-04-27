@@ -10,18 +10,16 @@ Simply use what I like to call CD mode:
 
 ## New Upstream Core or FTL Release
 
-### Not Using Docker
-
 Run Pi-hole's update:
 
     curl -sSLN https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/speedtestmod/mod.sh | sudo bash -s -- -u
 
-### Using Docker
+# With Docker
 
-[Get the updated image](https://github.com/pi-hole/docker-pi-hole/?tab=readme-ov-file#upgrading--reconfiguring) and [reinstall](https://github.com/arevindh/pihole-speedtest/wiki/Installing-Speedtest-Mod)
+## No New Upstream Core or FTL Release
 
-# Docker Compose
+You can use the button, the shell, or the following.
 
-You can use the button or the shell! If there's a new Core or FTL release, or you just want to, rebuild the image without cache:
+## New Upstream Core or FTL Release
 
-    docker compose down; docker compose build --no-cache; docker compose up -d
+If you're using a (modded) image, pull the updated version like described [here](https://github.com/pi-hole/docker-pi-hole/?tab=readme-ov-file#upgrading--reconfiguring) and [reinstall](https://github.com/arevindh/pihole-speedtest/wiki/Installing-Speedtest-Mod).
