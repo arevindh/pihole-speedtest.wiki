@@ -22,4 +22,4 @@ You can use the button, the shell, or the following.
 
 ## New Upstream Core or FTL Release
 
-If you're using a (modded) image, pull the updated version like described [here](https://github.com/pi-hole/docker-pi-hole/?tab=readme-ov-file#upgrading--reconfiguring) and [reinstall](https://github.com/arevindh/pihole-speedtest/wiki/Installing-Speedtest-Mod).
+If you're using a (modded) image, pull the updated version like described [here](https://github.com/pi-hole/docker-pi-hole/?tab=readme-ov-file#upgrading--reconfiguring) and [reinstall](https://github.com/arevindh/pihole-speedtest/wiki/Installing-Speedtest-Mod). If you're building the image, rebuild it without cache.
