@@ -8,4 +8,4 @@ You can use the button in settings or run this command in the shell.
 
 # With Docker
 
-First use the button in settings, or the shell if you so choose, then revert back to using the `pihole/pihole:latest` image.
+First use the button in settings, or the shell if you so choose, then revert to using the `pihole/pihole:latest` image.
