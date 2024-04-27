@@ -1,6 +1,6 @@
 # Examples
 
-## [Installing](https://github.com/arevindh/pihole-speedtest/wiki/Installing-Speedtest-Mod)
+## [Installing](https://github.com/arevindh/pihole-speedtest?tab=readme-ov-file#installing)
 
 ## [Updating](https://github.com/arevindh/pihole-speedtest/wiki/Updating--Speedtest-Mod)
 
