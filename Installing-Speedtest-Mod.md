@@ -9,9 +9,13 @@ You can just pipe to bash!
 
     curl -sSLN https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/speedtestmod/mod.sh | sudo bash
 
-# Docker Compose
+# With Docker
 
-Replace `image: pihole/pihole:latest` with the following in your `compose.yml`, then rebuild without cache.
+Simply change the image you're using to our modded one and proceed as usual.
+
+    ghcr.io/arevindh/pihole-speedtest:latest
+
+You may also run the Mod Script inside every new container yourself. For example, if you're using Compose, by replacing the `image` line with the following and rebuilding without cache.
 
     build:
         dockerfile_inline: |
