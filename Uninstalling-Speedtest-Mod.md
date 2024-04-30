@@ -4,7 +4,7 @@ The Mod and only the Mod will be removed. The database will be preserved if it's
 
 You can use the button in settings or run this command in the shell.
 
-    curl -sSLN https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/speedtestmod/mod.sh | sudo bash -s -- -n
+    curl -sSL https://github.com/arevindh/pihole-speedtest/raw/master/mod | sudo bash -s -- -n
 
 # With Docker
 
