@@ -9,3 +9,7 @@ The script was written because the Mod [needed](https://github.com/arevindh/piho
 or
 
     curl -sSLN //link/to/mod.sh | sudo bash [-s -- options]
+
+This repo hosts a shortcut to the former, which you can call like so:
+
+    curl -sSL https://github.com/arevindh/pihole-speedtest/raw/master/mod | sudo bash [-s -- options]
