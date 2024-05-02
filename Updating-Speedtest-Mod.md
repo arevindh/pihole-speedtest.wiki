@@ -1,4 +1,4 @@
-You can use the `(Re)install Latest` button in the web interface's speedtest settings in most cases, or one of the following methods, to update the Mod along with Pi-hole.
+You can use the buttons in the web interface's speedtest settings in most cases, or one of the following methods, to update the Mod along with Pi-hole.
 
 # Via the Shell
 
