@@ -10,6 +10,10 @@ or
 
     curl -sSLN //link/to/mod.sh | sudo bash [-s -- options]
 
+or, once installed
+
+    pihole -a -sm [options]
+
 This repo hosts a shortcut to the latter, which you can call like so:
 
     curl -sSL https://github.com/arevindh/pihole-speedtest/raw/master/mod | sudo bash [-s -- options]
